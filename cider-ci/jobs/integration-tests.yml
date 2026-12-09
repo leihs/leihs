@@ -29,7 +29,7 @@ jobs:
                 #!/bin/bash
                 set -euo pipefail
                 echo "Checking that feature definitions are up to date."
-                export PGUSER="${PG15USER}"; export PGPORT="${PG15PORT}"
+                export PGUSER="${PG18USER}"; export PGPORT="${PG18PORT}"
                 ./integration-tests/cider-ci/generators/bin/feature-tasks-check
 
 
